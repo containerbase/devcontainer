@@ -59,7 +59,7 @@ RUN install-tool buildx v0.39.1
 RUN install-tool docker-compose v5.8.1
 
 # renovate: datasource=github-releases packageName=containerbase/node-prebuild versioning=node
-RUN install-tool node 26.14.0
+RUN install-tool node 26.15.0
 
 # renovate: datasource=npm
 RUN install-tool pnpm 12.27.0
