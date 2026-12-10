@@ -62,7 +62,7 @@ RUN install-tool docker-compose v5.8.1
 RUN install-tool node 26.15.0
 
 # renovate: datasource=npm
-RUN install-tool pnpm 12.27.0
+RUN install-tool pnpm 12.28.0
 
 # renovate: datasource=github-releases packageName=containerbase/python-prebuild
 RUN install-tool python 3.15.3
