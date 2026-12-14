@@ -9,6 +9,11 @@
       "pinDigests": false
     },
     {
+      "description": "Treat major bumps as a `feat`",
+      "matchUpdateTypes": ["major"],
+      "semanticCommitType": "feat"
+    },
+    {
       "description": "Trigger fix release for git updates",
       "matchDepNames": ["git"],
       "semanticCommitType": "fix",
